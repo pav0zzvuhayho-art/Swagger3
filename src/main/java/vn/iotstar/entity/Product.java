@@ -44,8 +44,7 @@ public class Product implements Serializable {
     @Column(nullable = false)
     private short status;
 
-    @JsonIgnore
     @ManyToOne
     @JoinColumn(name = "categoryId")
     private Category category;
-}
+}	
